@@ -74,3 +74,97 @@
     }
 }
 
+
+/* =====================================
+   HOME PAGE PROJECT SCREENSHOTS
+===================================== */
+
+.project-art,
+.project-art.travel {
+    height: 240px;
+    padding: 10px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.project-art a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.featured-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 8px;
+    transition: transform 0.5s ease;
+}
+
+.project-art:hover .featured-image {
+    transform: scale(1.05);
+}
+
+/* =====================================
+   INTERACTIVE EFFECTS
+===================================== */
+
+.icon-btn {
+    transition: background 0.3s ease,
+                transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.icon-btn:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+}
+
+.tag {
+    transition: border-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.tag:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+/* =====================================
+   RESPONSIVE SCREENSHOTS
+===================================== */
+
+@media (max-width: 768px) {
+
+    .project-art,
+    .project-art.travel {
+        height: 200px;
+        padding: 8px;
+    }
+
+    .featured-image {
+        width: 100%;
+        height: 100%;
+    }
+}
+
+/* =====================================
+   PRINT OPTIMIZATION
+===================================== */
+
+@media print {
+
+    .project-art,
+    .project-cover.repository,
+    .project-cover.journey {
+        display: none !important;
+    }
+
+    .card {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}

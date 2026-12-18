@@ -1,29 +1,231 @@
+
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Hemanth V Nyamagouda — computer science student portfolio, resume and bio-data.">
-<title>Academic Projects | Hemanth V Nyamagouda</title>
-<link rel="stylesheet" href="style.css">
-<script src="script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Hemanth V Nyamagouda — computer science student portfolio, resume and bio-data.">
+
+    <title>Academic Projects | Hemanth V Nyamagouda</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery Library -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js" defer></script>
 </head>
+
 <body>
+
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><nav class="nav wrap" aria-label="Main navigation"><a class="brand" href="index.html"><span class="logo">HN</span> Hemanth.</a><ul id="nav-links"><li><a href="index.html">Home</a></li><li><a href="resume.html">Resume</a></li><li><a href="projects.html" aria-current="page">Projects</a></li><li><a href="biodata.html">Bio-data</a></li></ul><div class="nav-actions"><button class="icon-btn" id="theme" type="button" aria-label="Switch theme">☀</button><button class="icon-btn menu" id="menu" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">☰</button></div></nav></header>
+
+<!-- NAVIGATION BAR -->
+
+<header class="top">
+    <nav class="nav wrap" aria-label="Main navigation">
+
+        <a class="brand" href="index.html">
+            <span class="logo">HN</span> Hemanth.
+        </a>
+
+        <ul id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="projects.html" aria-current="page">Projects</a></li>
+            <li><a href="biodata.html">Bio-data</a></li>
+        </ul>
+
+        <div class="nav-actions">
+
+            <button class="icon-btn" id="theme"
+                    type="button" aria-label="Switch theme">
+                ☀
+            </button>
+
+            <button class="icon-btn menu" id="menu"
+                    type="button"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                ☰
+            </button>
+
+        </div>
+
+    </nav>
+</header>
+
+<!-- MAIN CONTENT -->
+
 <main id="main" class="wrap">
-<header class="page-head reveal"><div><div class="eyebrow">Academic portfolio</div><h1>Projects.</h1><p>Explore my academic applications and try the deployed websites.</p></div></header>
-<section class="section project-list" aria-label="Academic projects">
-<article class="card project-detail reveal">
-<div class="project-cover repository" aria-hidden="true"><div class="cover-window"><div class="cover-top"><span></span><span></span><span></span></div><div class="cover-content"><div class="cover-side">SPR</div><div class="cover-main"><strong>Project Repository</strong><div class="cover-line"></div><div class="cover-tiles"><span>Projects</span><span>Review</span></div><div class="cover-line short"></div></div></div></div></div>
-<div class="project-info"><div class="eyebrow">Full-stack web application</div><h2>Student Project Repository</h2><p>A centralised platform to organise academic projects and support department-wise project review and access.</p><ul class="feature-list"><li>Student submissions and project management</li><li>Department and HOD approval workflows</li><li>Role-based access to academic projects</li></ul><div class="meta"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">HTML / CSS</span><span class="tag">JavaScript</span></div><div class="buttons"><a class="btn primary" href="https://pesitmprojectrepo.ct.ws/" target="_blank" rel="noopener noreferrer" aria-label="Open Student Project Repository live website in a new tab">Live Demo ↗</a></div></div>
-</article>
-<article class="card project-detail reveal">
-<div class="project-cover journey" aria-hidden="true"><div class="cover-window"><div class="cover-top"><span></span><span></span><span></span></div><div class="journey-content"><strong>SmartJourney AI</strong><div class="journey-map"><span>✈</span></div><div class="cover-tiles"><span>Itinerary</span><span>Budget</span></div></div></div></div>
-<div class="project-info"><div class="eyebrow">AI-powered travel application</div><h2>AI Travel Planner</h2><p>Personalised travel planning that brings together destination information, weather and itinerary ideas.</p><ul class="feature-list"><li>Day-by-day trip planning</li><li>Weather-aware travel recommendations</li><li>Destination and budget information</li></ul><div class="meta"><span class="tag">Python</span><span class="tag">AI Agents</span><span class="tag">APIs</span></div><div class="buttons"><a class="btn primary" href="https://smartjourneyai.onrender.com" target="_blank" rel="noopener noreferrer" aria-label="Open AI Travel Planner live website in a new tab">Live Demo ↗</a></div></div>
-</article>
-</section>
+
+    <header class="page-head reveal">
+
+        <div>
+            <div class="eyebrow">Academic portfolio</div>
+
+            <h1>Projects.</h1>
+
+            <p>
+                Explore my academic applications and try
+                the deployed websites.
+            </p>
+        </div>
+
+    </header>
+
+    <section class="section project-list"
+             aria-label="Academic projects">
+
+        <!-- PROJECT 1: STUDENT PROJECT REPOSITORY -->
+
+        <article class="card project-detail reveal">
+
+            <div class="project-cover repository">
+
+                <a href="https://pesitmprojectrepo.ct.ws/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="images/repository.png"
+                         alt="Student Project Repository website screenshot"
+                         class="project-image"
+                         loading="lazy">
+
+                </a>
+
+            </div>
+
+            <div class="project-info">
+
+                <div class="eyebrow">
+                    Full-stack web application
+                </div>
+
+                <h2>Student Project Repository</h2>
+
+                <p>
+                    A centralised platform to organise academic
+                    projects and support department-wise project
+                    review and access.
+                </p>
+
+                <ul class="feature-list">
+                    <li>Student submissions and project management</li>
+                    <li>Department and HOD approval workflows</li>
+                    <li>Role-based access to academic projects</li>
+                </ul>
+
+                <div class="meta">
+                    <span class="tag">PHP</span>
+                    <span class="tag">MySQL</span>
+                    <span class="tag">HTML / CSS</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+
+                <div class="buttons">
+
+                    <a class="btn primary"
+                       href="https://pesitmprojectrepo.ct.ws/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Open Student Project Repository live website in a new tab">
+
+                        Live Demo ↗
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- PROJECT 2: AI TRAVEL PLANNER -->
+
+        <article class="card project-detail reveal">
+
+            <div class="project-cover journey">
+
+                <a href="https://smartjourneyai.onrender.com"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="images/travel-planner.png"
+                         alt="SmartJourney AI Travel Planner website screenshot"
+                         class="project-image"
+                         loading="lazy">
+
+                </a>
+
+            </div>
+
+            <div class="project-info">
+
+                <div class="eyebrow">
+                    AI-powered travel application
+                </div>
+
+                <h2>AI Travel Planner</h2>
+
+                <p>
+                    Personalised travel planning that brings
+                    together destination information, weather
+                    and itinerary ideas.
+                </p>
+
+                <ul class="feature-list">
+                    <li>Day-by-day trip planning</li>
+                    <li>Weather-aware travel recommendations</li>
+                    <li>Destination and budget information</li>
+                </ul>
+
+                <div class="meta">
+                    <span class="tag">Python</span>
+                    <span class="tag">AI Agents</span>
+                    <span class="tag">APIs</span>
+                </div>
+
+                <div class="buttons">
+
+                    <a class="btn primary"
+                       href="https://smartjourneyai.onrender.com"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Open AI Travel Planner live website in a new tab">
+
+                        Live Demo ↗
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </section>
+
 </main>
-<footer class="footer"><div class="wrap"><span>© <span data-year>2026</span> Hemanth V Nyamagouda</span><a href="index.html">Back to home ↑</a></div></footer>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="wrap">
+
+        <span>
+            © <span data-year>2026</span> Hemanth V Nyamagouda
+        </span>
+
+        <a href="#top">Back to top ↑</a>
+
+    </div>
+
+</footer>
+
 </body>
 </html>
